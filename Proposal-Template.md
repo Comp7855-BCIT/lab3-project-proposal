@@ -4,7 +4,7 @@
 
 **Team members:** __________________________________________________________
 
-_Fill in this Markdown version or the `.docx` original, then submit a PDF to
+_Fill in this Markdown version or the `.docx` version, then submit a PDF to
 the Lab 3 dropbox by the end of Week 3._
 
 ---

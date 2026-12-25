@@ -1,8 +1,7 @@
 # Problem Definition Matrix (Lab 3)
 
-_Markdown version of `Problem-Definition-Matrix.xlsx` (original spreadsheet
-kept for students who prefer Excel). Copy this table and score your top three
-ideas from 1 (low) to 5 (high) for each factor._
+_Editable spreadsheet: `Problem-Definition-Matrix.xlsx`. Or copy this table
+and score your top three ideas from 1 (low) to 5 (high) for each factor._
 
 **Instructions:**
 1. Make your own copy (download the `.xlsx` or copy this table).

@@ -1,6 +1,6 @@
 # Lab 3 — Project Proposal & Scoping
 
-_Printable original: `Lab-03-Project-Proposal-and-Scoping.pdf`. Templates:
+_Printable handout: `Lab-03-Project-Proposal-and-Scoping.pdf`. Templates:
 `Proposal-Template.md` (and `.docx`), `Problem-Definition-Matrix.md` (and
 `.xlsx`)._
 
